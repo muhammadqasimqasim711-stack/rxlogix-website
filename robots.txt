@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /confirmation/
+Disallow: /site-search/
+Disallow: /ja/confirmation/
+Disallow: /ja/site-search/
+
+Sitemap: https://vercel.app
